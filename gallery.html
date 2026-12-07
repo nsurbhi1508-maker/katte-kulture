@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- gallery.html: asymmetrical placeholder gallery with viewer. Student concept draft, not the official Katte Kulture website. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2F4A3A">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Gallery | Katte Kulture</title>
+  <meta name="description" content="Photo gallery with photo viewer (placeholders).">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gallery | Katte Kulture">
+  <meta property="og:description" content="Photo gallery with photo viewer (placeholders).">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="wordmark" href="index.html" aria-label="Katte Kulture, home">Katte <span>Kulture</span></a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="overlay">Menu</button>
+  </div>
+</header>
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Site navigation">
+  <nav aria-label="Main"><ul class="ov-links"><li><a href="index.html" style="--i:0">Home</a></li><li><a href="about.html" style="--i:1">Our Story</a></li><li><a href="menu.html" style="--i:2">Menu</a></li><li><a href="gallery.html" style="--i:3" aria-current="page">Gallery</a></li><li><a href="events.html" style="--i:4">Events</a></li><li><a href="contact.html" style="--i:5">Visit & Contact</a></li></ul></nav>
+  <div class="ov-foot">
+    <a href="https://www.instagram.com/katte.kulture/" target="_blank" rel="noopener">@katte.kulture<span class="sr-only"> (opens in a new tab)</span></a>
+    <a href="tel:+916360244791">063602 44791</a>
+    <button class="btn btn-outline" id="theme-toggle" type="button" aria-pressed="false">☾ Dark mode</button>
+  </div>
+</div>
+<main id="main">
+<section class="page-banner"><div class="container">
+  <p class="eyebrow">Gallery</p><h1>A look around</h1><p>Stand-in photos from Wikimedia Commons until the café supplies its own. See the photo credits.</p>
+</div></section>
+<section class="section"><div class="container">
+  <ul class="gallery" style="padding:0;margin:0"><li class="big"><button class="g-item" type="button" data-caption="Courtyard" aria-label="Open photo: Courtyard"><figure class="ph square" data-img="images/gallery-courtyard.jpg" data-alt="The courtyard" role="img" aria-label="Photo placeholder: The courtyard"><span class="ph-label">images/gallery-courtyard.jpg</span></figure></button></li>
+<li class=""><button class="g-item" type="button" data-caption="Marble tables" aria-label="Open photo: Marble tables"><figure class="ph square" data-img="images/gallery-marble-tables.jpg" data-alt="Marble tables inside the café" role="img" aria-label="Photo placeholder: Marble tables inside the café"><span class="ph-label">images/gallery-marble-tables.jpg</span></figure></button></li>
+<li class="tallc"><button class="g-item" type="button" data-caption="Restored heritage home" aria-label="Open photo: Restored heritage home"><figure class="ph square" data-img="images/gallery-heritage-home.jpg" data-alt="The restored heritage home from outside" role="img" aria-label="Photo placeholder: The restored heritage home from outside"><span class="ph-label">images/gallery-heritage-home.jpg</span></figure></button></li>
+<li class=""><button class="g-item" type="button" data-caption="Greenery" aria-label="Open photo: Greenery"><figure class="ph square" data-img="images/gallery-greenery.jpg" data-alt="Greenery around the seating" role="img" aria-label="Photo placeholder: Greenery around the seating"><span class="ph-label">images/gallery-greenery.jpg</span></figure></button></li>
+<li class="widec"><button class="g-item" type="button" data-caption="Indoor seating" aria-label="Open photo: Indoor seating"><figure class="ph square" data-img="images/gallery-indoor-seating.jpg" data-alt="Indoor seating" role="img" aria-label="Photo placeholder: Indoor seating"><span class="ph-label">images/gallery-indoor-seating.jpg</span></figure></button></li>
+<li class=""><button class="g-item" type="button" data-caption="Outdoor seating" aria-label="Open photo: Outdoor seating"><figure class="ph square" data-img="images/gallery-outdoor-seating.jpg" data-alt="Outdoor seating" role="img" aria-label="Photo placeholder: Outdoor seating"><span class="ph-label">images/gallery-outdoor-seating.jpg</span></figure></button></li>
+<li class="tallc"><button class="g-item" type="button" data-caption="Pet-friendly café" aria-label="Open photo: Pet-friendly café"><figure class="ph square" data-img="images/gallery-pet-friendly.jpg" data-alt="A pet enjoying the café with its owner" role="img" aria-label="Photo placeholder: A pet enjoying the café with its owner"><span class="ph-label">images/gallery-pet-friendly.jpg</span></figure></button></li>
+<li class="big"><button class="g-item" type="button" data-caption="The katte" aria-label="Open photo: The katte"><figure class="ph square" data-img="images/gallery-katte-corner.jpg" data-alt="A corner of the katte for sitting and sharing" role="img" aria-label="Photo placeholder: A corner of the katte for sitting and sharing"><span class="ph-label">images/gallery-katte-corner.jpg</span></figure></button></li>
+<li class=""><button class="g-item" type="button" data-caption="Vietnamese Shakerato" aria-label="Open photo: Vietnamese Shakerato"><figure class="ph square" data-img="images/gallery-shakerato.jpg" data-alt="Vietnamese Shakerato on a table" role="img" aria-label="Photo placeholder: Vietnamese Shakerato on a table"><span class="ph-label">images/gallery-shakerato.jpg</span></figure></button></li>
+<li class=""><button class="g-item" type="button" data-caption="Matcha" aria-label="Open photo: Matcha"><figure class="ph square" data-img="images/gallery-matcha.jpg" data-alt="Matcha drink" role="img" aria-label="Photo placeholder: Matcha drink"><span class="ph-label">images/gallery-matcha.jpg</span></figure></button></li>
+<li class="widec"><button class="g-item" type="button" data-caption="Sandwich" aria-label="Open photo: Sandwich"><figure class="ph square" data-img="images/gallery-sandwich.jpg" data-alt="A sandwich on a plate" role="img" aria-label="Photo placeholder: A sandwich on a plate"><span class="ph-label">images/gallery-sandwich.jpg</span></figure></button></li>
+<li class=""><button class="g-item" type="button" data-caption="Basque Cheesecake" aria-label="Open photo: Basque Cheesecake"><figure class="ph square" data-img="images/gallery-cheesecake.jpg" data-alt="A slice of Basque Cheesecake" role="img" aria-label="Photo placeholder: A slice of Basque Cheesecake"><span class="ph-label">images/gallery-cheesecake.jpg</span></figure></button></li></ul>
+  <p class="note">Click a tile to open the viewer. Use the arrow keys, the buttons or swipe to move between photos, and Esc or Close to leave.</p>
+</div></section>
+<dialog class="lightbox" id="viewer" aria-label="Photo viewer">
+  <div class="lb-inner">
+    <button class="lb-btn lb-close" type="button">Close ✕</button>
+    <div class="lb-stage"></div>
+    <p class="lb-caption" aria-live="polite"></p>
+    <p class="lb-count"></p>
+    <div class="lb-controls"><button class="lb-btn lb-prev" type="button">← Previous</button><button class="lb-btn lb-next" type="button">Next →</button></div>
+  </div>
+</dialog>
+</main>
+<a class="btn plan-cta" href="contact.html">Plan a visit</a>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2>Katte Kulture</h2>
+        <p>Rooted in heritage. Brewed for today.<br>Sip, sit and share on our katte.</p>
+        <p><a href="https://www.instagram.com/katte.kulture/" target="_blank" rel="noopener">Instagram @katte.kulture<span class="sr-only"> (opens in a new tab)</span></a></p>
+      </div>
+      <div>
+        <h2>Hours</h2>
+        <p>Open daily<br>8 AM to 10 PM</p>
+        <p>Phone: <a href="tel:+916360244791">063602 44791</a></p>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <address>425, 18th Main Rd, 4th T Block East,<br>Pattabhirama Nagar, Jayanagar,<br>Bengaluru 560041</address>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Katte+Kulture+425+18th+Main+Rd+4th+T+Block+East+Jayanagar+Bengaluru+560041" target="_blank" rel="noopener">Open in Google Maps<span class="sr-only"> (opens in a new tab)</span></a></p>
+      </div>
+    </div>
+    <p class="draft-note">Photos are stand-ins from Wikimedia Commons, not pictures of the café. <a href="credits.html">Photo credits</a>.<br>Student concept draft for a college final project. This is not the official Katte Kulture website. © <span class="year">2026</span></p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" integrity="sha384-eD5ubmuCcvTdCADWuSchJYE7wcj2nzNr0itbrh6w/KJyBiltSZ8w3VFRBSWu5YQ8" crossorigin="anonymous" defer></script>
+<script src="js/photos.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

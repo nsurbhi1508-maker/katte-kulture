@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<!-- index.html: home page (hero carousel, story, menu preview, rails, reviews, FAQ). Student concept draft, not the official Katte Kulture website. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2F4A3A">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Katte Kulture | Café in Jayanagar, Bengaluru (student concept)</title>
+  <meta name="description" content="Katte Kulture is a modern-day coffee shop in a restored Indian home in Jayanagar, Bengaluru. Student concept draft.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Katte Kulture | Café in Jayanagar, Bengaluru (student concept)">
+  <meta property="og:description" content="Katte Kulture is a modern-day coffee shop in a restored Indian home in Jayanagar, Bengaluru. Student concept draft.">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="wordmark" href="index.html" aria-label="Katte Kulture, home">Katte <span>Kulture</span></a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="overlay">Menu</button>
+  </div>
+</header>
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Site navigation">
+  <nav aria-label="Main"><ul class="ov-links"><li><a href="index.html" style="--i:0" aria-current="page">Home</a></li><li><a href="about.html" style="--i:1">Our Story</a></li><li><a href="menu.html" style="--i:2">Menu</a></li><li><a href="gallery.html" style="--i:3">Gallery</a></li><li><a href="events.html" style="--i:4">Events</a></li><li><a href="contact.html" style="--i:5">Visit & Contact</a></li></ul></nav>
+  <div class="ov-foot">
+    <a href="https://www.instagram.com/katte.kulture/" target="_blank" rel="noopener">@katte.kulture<span class="sr-only"> (opens in a new tab)</span></a>
+    <a href="tel:+916360244791">063602 44791</a>
+    <button class="btn btn-outline" id="theme-toggle" type="button" aria-pressed="false">☾ Dark mode</button>
+  </div>
+</div>
+<main id="main">
+<section class="hero" data-carousel aria-roledescription="carousel" aria-label="Photos of Katte Kulture">
+  <div class="hero-slides">
+    <div class="slide is-active" role="group" aria-roledescription="slide"><figure class="ph " data-img="images/hero-courtyard.jpg" data-alt="The courtyard and heritage home at Katte Kulture" data-eager role="img" aria-label="Photo placeholder: The courtyard and heritage home at Katte Kulture"><span class="ph-label">images/hero-courtyard.jpg</span></figure></div>
+    <div class="slide" role="group" aria-roledescription="slide"><figure class="ph " data-img="images/hero-katte.jpg" data-alt="Friends sitting together on the katte" data-eager role="img" aria-label="Photo placeholder: Friends sitting together on the katte"><span class="ph-label">images/hero-katte.jpg</span></figure></div>
+    <div class="slide" role="group" aria-roledescription="slide"><figure class="ph " data-img="images/hero-interior.jpg" data-alt="Inside the restored Indian home" data-eager role="img" aria-label="Photo placeholder: Inside the restored Indian home"><span class="ph-label">images/hero-interior.jpg</span></figure></div>
+    <div class="slide" role="group" aria-roledescription="slide"><figure class="ph " data-img="images/hero-coffee.jpg" data-alt="A cup of coffee on a table at Katte Kulture" data-eager role="img" aria-label="Photo placeholder: A cup of coffee on a table at Katte Kulture"><span class="ph-label">images/hero-coffee.jpg</span></figure></div>
+  </div>
+  <div class="container hero-content">
+    <div class="hero-top"><p class="status-badge" role="status"><span class="dot" aria-hidden="true"></span><span class="status-text">Checking hours…</span></p><span class="made-label">Made fresh daily</span></div>
+    <h1><span class="sr-only">Katte Kulture. </span><span class="h-line"><span style="--l:0">Rooted in heritage.</span></span><span class="h-line"><span style="--l:1"><em>Brewed</em> for today.</span></span></h1>
+    <p class="tagline">Sip, sit and share on our katte.</p>
+    <p class="hero-sub">A modern-day coffee shop in a restored Indian home in Jayanagar, Bengaluru.</p>
+    <a class="btn btn-clay hero-main" href="menu.html">Experience our menu</a>
+    <ul class="hero-links" aria-label="Explore">
+      <li><a href="#coffee">Specialty Coffee</a></li>
+      <li><a href="#courtyard">Courtyard Seating</a></li>
+      <li><a href="#work">Work-Friendly</a></li>
+      <li><a href="#pets">Pet-Friendly</a></li>
+      <li><a href="#breakfast">Breakfast</a></li>
+      <li><a href="#desserts">Desserts</a></li>
+    </ul>
+    <div class="btn-row"><a class="btn btn-clay hero-main" href="contact.html">Plan a visit</a><span class="btn-wrap"><a class="btn btn-outline" href="#" data-tbc>Order online</a><small>Link to be confirmed</small></span></div>
+  </div>
+  <button class="car-arrow car-prev" type="button" aria-label="Previous photo">←</button>
+  <button class="car-arrow car-next" type="button" aria-label="Next photo">→</button>
+  <div class="car-ui"><div class="car-dots"></div><button class="car-pause" type="button" aria-label="Pause photo slideshow">Pause</button></div>
+</section>
+
+
+
+<aside class="press" aria-label="Press"><div class="container"><span class="p-label">As seen in</span><a href="https://designpataki.com/brewed-to-perfection-5-coffee-houses-in-bengaluru-blending-art-culture" target="_blank" rel="noopener">Featured in Design Pataki: Katte Kulture, Jayanagar – Keeping The Togetherness Alive<span class="sr-only"> (opens in a new tab)</span></a></div></aside>
+
+<section class="section" id="story"><div class="container two-col">
+  <figure class="ph " data-img="images/katte-platform.jpg" data-alt="Seating on the katte, the traditional platform outside a home" role="img" aria-label="Photo placeholder: Seating on the katte, the traditional platform outside a home"><span class="ph-label">images/katte-platform.jpg</span></figure>
+  <div>
+    <p class="eyebrow">Our Story</p>
+    <h2>Come sit on our katte</h2>
+    <p class="lead">In Kannada, <em>katte</em> is the platform outside homes, under trees or beside temples, where neighbours gathered to talk, share stories and sip coffee or chai.</p>
+    <p>Katte Kulture brings that habit back, inside a restored Indian home in Jayanagar. Founded by sisters Arpitha and Ashritha and opened in September 2024, it is inspired by the coffee plantations of Chikmagalur.</p>
+    <a class="btn btn-outline" href="about.html">Read our story</a>
+  </div>
+</div></section>
+
+<div class="stone" style="--from:var(--bg);--to:var(--band)" aria-hidden="true"><svg viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0 34V26H430V12H770V26H1200V34Z"/></svg></div>
+<section class="section band"><div class="container">
+  <p class="eyebrow">Come as you are</p>
+  <h2>A café that fits your day</h2>
+  <div class="cards three">
+    <div class="card" id="pets"><h3>Pet-friendly</h3><p>Bring your four-legged friend along.</p></div>
+    <div class="card"><h3>Indoor &amp; outdoor seating</h3><p>Pick a table inside the home or out in the open.</p></div>
+    <div class="card" id="work"><h3>Work-friendly</h3><p>Wi-Fi is available, so a laptop session fits right in.</p></div>
+  </div>
+</div></section>
+
+<div class="stone" style="--from:var(--band);--to:var(--bg)" aria-hidden="true"><svg viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0 34V26H430V12H770V26H1200V34Z"/></svg></div>
+<section class="section" id="craft"><div class="container">
+  <div class="sec-head"><p class="eyebrow">The Craft of Katte</p><h2>Four things we care about</h2></div>
+  <div class="pillars">
+    <a class="pillar" href="menu.html#hot-drinks"><span class="num">01</span><h3>Coffee</h3><p>Inspired by the coffee plantations of Chikmagalur.</p><span class="go">See the drinks →</span></a>
+    <a class="pillar" href="menu.html#food"><span class="num">02</span><h3>Kitchen</h3><p>Sandwiches, toast, snacks and sweet things.</p><span class="go">See the food →</span></a>
+    <a class="pillar" href="gallery.html"><span class="num">03</span><h3>Courtyard</h3><p>A restored home with indoor and outdoor seating.</p><span class="go">See the gallery →</span></a>
+    <a class="pillar" href="events.html"><span class="num">04</span><h3>Community</h3><p>A place for neighbours, friends and pets to gather.</p><span class="go">See event ideas →</span></a>
+  </div>
+</div></section>
+
+<div class="stone" style="--from:var(--bg);--to:var(--surface)" aria-hidden="true"><svg viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0 34V26H430V12H770V26H1200V34Z"/></svg></div>
+<section class="section alt" id="menu-preview"><div class="container">
+  <div class="sec-head"><p class="eyebrow">Menu</p><h2>What's on the katte</h2><p class="lead">A short taste of the menu. Every price is to be confirmed.</p></div>
+  <div class="cat-grid">
+    <article class="cat-card" id="coffee" data-menu-cat="Hot Drinks"><figure class="ph " data-img="images/menu-hot-drinks.jpg" data-alt="A hot drink served at Katte Kulture" role="img" aria-label="Photo placeholder: A hot drink served at Katte Kulture"><span class="ph-label">images/menu-hot-drinks.jpg</span></figure><h3>Hot Drinks</h3><ul></ul><span class="price-tbc">Prices to be confirmed</span></article>
+    <article class="cat-card" data-menu-cat="Cold Drinks"><figure class="ph " data-img="images/menu-cold-drinks.jpg" data-alt="A cold drink served at Katte Kulture" role="img" aria-label="Photo placeholder: A cold drink served at Katte Kulture"><span class="ph-label">images/menu-cold-drinks.jpg</span></figure><h3>Cold Drinks</h3><ul></ul><span class="price-tbc">Prices to be confirmed</span></article>
+    <article class="cat-card" data-menu-cat="Food"><figure class="ph " data-img="images/menu-food.jpg" data-alt="A plate of food at Katte Kulture" role="img" aria-label="Photo placeholder: A plate of food at Katte Kulture"><span class="ph-label">images/menu-food.jpg</span></figure><h3>Food</h3><ul></ul><span class="price-tbc">Prices to be confirmed</span></article>
+    <article class="cat-card" id="desserts" data-menu-cat="Sweet"><figure class="ph " data-img="images/menu-sweet.jpg" data-alt="A sweet treat at Katte Kulture" role="img" aria-label="Photo placeholder: A sweet treat at Katte Kulture"><span class="ph-label">images/menu-sweet.jpg</span></figure><h3>Sweet</h3><ul></ul><span class="price-tbc">Prices to be confirmed</span></article>
+  </div>
+  <noscript><p>See the <a href="menu.html">full menu page</a>.</p></noscript>
+  <div class="btn-row"><a class="btn" href="menu.html">See full menu</a><span class="btn-wrap"><a class="btn btn-outline" href="#" data-tbc>Order online</a><small>Link to be confirmed</small></span></div>
+  <p class="note">Temperature options for drinks are to be confirmed. Please check with the café.</p>
+</div></section>
+
+<div class="stone" style="--from:var(--surface);--to:var(--bg)" aria-hidden="true"><svg viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0 34V26H430V12H770V26H1200V34Z"/></svg></div>
+<section class="section" id="mood"><div class="container">
+  <p class="eyebrow">Can't decide?</p>
+  <h2>What should I try?</h2>
+  <p class="lead">Tell us your mood and get a suggestion from the menu.</p>
+  <div class="mood-box">
+    <form id="mood-form">
+      <label for="mood-select">I'm feeling…</label>
+      <select id="mood-select"><option value="">Choose a mood</option></select>
+      <noscript>This picker needs JavaScript. You can browse the full <a href="menu.html">menu</a> instead.</noscript>
+    </form>
+    <div class="mood-result" id="mood-result" aria-live="polite"></div>
+    <p class="note">Suggestions are from this student project, not an official recommendation by the café. Prices are to be confirmed.</p>
+  </div>
+</div></section>
+<div class="stone" style="--from:var(--bg);--to:var(--bg)" aria-hidden="true"><svg viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0 34V26H430V12H770V26H1200V34Z"/></svg></div>
+<section class="section" id="breakfast" data-rail><div class="container">
+  <div class="rail-head">
+    <div><p class="eyebrow">Breakfast &amp; food</p><h2>Something to eat</h2></div>
+    <div class="rail-btns"><button class="round-btn rail-prev" type="button" aria-label="Scroll food photos left">←</button><button class="round-btn rail-next" type="button" aria-label="Scroll food photos right">→</button></div>
+  </div>
+  <ul class="rail" aria-label="Food photos, scroll sideways">
+    <li><figure class="ph " data-img="images/food-1.jpg" data-alt="Avocado Toast at Katte Kulture" role="img" aria-label="Photo placeholder: Avocado Toast at Katte Kulture"><span class="ph-label">images/food-1.jpg</span></figure><p class="rail-cap">Avocado Toast<small>Price to be confirmed</small></p></li>
+    <li><figure class="ph " data-img="images/food-2.jpg" data-alt="Chicken Ghee Roast Sandwich at Katte Kulture" role="img" aria-label="Photo placeholder: Chicken Ghee Roast Sandwich at Katte Kulture"><span class="ph-label">images/food-2.jpg</span></figure><p class="rail-cap">Chicken Ghee Roast Sandwich<small>Price to be confirmed</small></p></li>
+    <li><figure class="ph " data-img="images/food-3.jpg" data-alt="Pesto Mushroom Sandwich at Katte Kulture" role="img" aria-label="Photo placeholder: Pesto Mushroom Sandwich at Katte Kulture"><span class="ph-label">images/food-3.jpg</span></figure><p class="rail-cap">Pesto Mushroom Sandwich<small>Price to be confirmed</small></p></li>
+    <li><figure class="ph " data-img="images/food-4.jpg" data-alt="Ragi Chips at Katte Kulture" role="img" aria-label="Photo placeholder: Ragi Chips at Katte Kulture"><span class="ph-label">images/food-4.jpg</span></figure><p class="rail-cap">Ragi Chips<small>Price to be confirmed</small></p></li>
+    <li><figure class="ph " data-img="images/food-5.jpg" data-alt="Korean Cream Cheese Bun at Katte Kulture" role="img" aria-label="Photo placeholder: Korean Cream Cheese Bun at Katte Kulture"><span class="ph-label">images/food-5.jpg</span></figure><p class="rail-cap">Korean Cream Cheese Bun<small>Price to be confirmed</small></p></li>
+    <li><figure class="ph " data-img="images/food-6.jpg" data-alt="Basque Cheesecake at Katte Kulture" role="img" aria-label="Photo placeholder: Basque Cheesecake at Katte Kulture"><span class="ph-label">images/food-6.jpg</span></figure><p class="rail-cap">Basque Cheesecake<small>Price to be confirmed</small></p></li>
+  </ul>
+  <p class="note">Drag, swipe or use the arrows. Menu items are those guests have mentioned.</p>
+</div></section>
+
+<div class="stone" style="--from:var(--bg);--to:var(--band)" aria-hidden="true"><svg viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0 34V26H430V12H770V26H1200V34Z"/></svg></div>
+<section class="section band" id="savour"><div class="container">
+  <p class="eyebrow">Take your time</p>
+  <h2>Savour the moment</h2>
+  <p class="lead">Coffee, company and a seat on the katte.</p>
+  <ul class="strip">
+    <li><figure class="ph " data-img="images/savour-1.jpg" data-alt="Moment 1 at Katte Kulture: coffee, company and calm" role="img" aria-label="Photo placeholder: Moment 1 at Katte Kulture: coffee, company and calm"><span class="ph-label">images/savour-1.jpg</span></figure></li>
+    <li><figure class="ph " data-img="images/savour-2.jpg" data-alt="Moment 2 at Katte Kulture: coffee, company and calm" role="img" aria-label="Photo placeholder: Moment 2 at Katte Kulture: coffee, company and calm"><span class="ph-label">images/savour-2.jpg</span></figure></li>
+    <li><figure class="ph " data-img="images/savour-3.jpg" data-alt="Moment 3 at Katte Kulture: coffee, company and calm" role="img" aria-label="Photo placeholder: Moment 3 at Katte Kulture: coffee, company and calm"><span class="ph-label">images/savour-3.jpg</span></figure></li>
+    <li><figure class="ph " data-img="images/savour-4.jpg" data-alt="Moment 4 at Katte Kulture: coffee, company and calm" role="img" aria-label="Photo placeholder: Moment 4 at Katte Kulture: coffee, company and calm"><span class="ph-label">images/savour-4.jpg</span></figure></li>
+    <li><figure class="ph " data-img="images/savour-5.jpg" data-alt="Moment 5 at Katte Kulture: coffee, company and calm" role="img" aria-label="Photo placeholder: Moment 5 at Katte Kulture: coffee, company and calm"><span class="ph-label">images/savour-5.jpg</span></figure></li>
+  </ul>
+</div></section>
+
+<div class="stone" style="--from:var(--band);--to:var(--bg)" aria-hidden="true"><svg viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0 34V26H430V12H770V26H1200V34Z"/></svg></div>
+<section class="section" id="courtyard"><div class="container">
+  <div class="sec-head center"><p class="eyebrow">Ambience</p><h2>The courtyard</h2></div>
+  <ul class="ambience">
+    <li><button class="g-item" type="button" data-caption="Ambience 1" aria-label="Open photo: Ambience 1"><figure class="ph portrait" data-img="images/ambience-1.jpg" data-alt="Ambience photo 1: the courtyard and greenery at Katte Kulture" role="img" aria-label="Photo placeholder: Ambience photo 1: the courtyard and greenery at Katte Kulture"><span class="ph-label">images/ambience-1.jpg</span></figure></button></li>
+    <li><button class="g-item" type="button" data-caption="Ambience 2" aria-label="Open photo: Ambience 2"><figure class="ph portrait" data-img="images/ambience-2.jpg" data-alt="Ambience photo 2: the courtyard and greenery at Katte Kulture" role="img" aria-label="Photo placeholder: Ambience photo 2: the courtyard and greenery at Katte Kulture"><span class="ph-label">images/ambience-2.jpg</span></figure></button></li>
+    <li><button class="g-item" type="button" data-caption="Ambience 3" aria-label="Open photo: Ambience 3"><figure class="ph portrait" data-img="images/ambience-3.jpg" data-alt="Ambience photo 3: the courtyard and greenery at Katte Kulture" role="img" aria-label="Photo placeholder: Ambience photo 3: the courtyard and greenery at Katte Kulture"><span class="ph-label">images/ambience-3.jpg</span></figure></button></li>
+    <li><button class="g-item" type="button" data-caption="Ambience 4" aria-label="Open photo: Ambience 4"><figure class="ph portrait" data-img="images/ambience-4.jpg" data-alt="Ambience photo 4: the courtyard and greenery at Katte Kulture" role="img" aria-label="Photo placeholder: Ambience photo 4: the courtyard and greenery at Katte Kulture"><span class="ph-label">images/ambience-4.jpg</span></figure></button></li>
+  </ul>
+  <p class="ambience-caption">A restored heritage home, a courtyard to sit in, greenery to sit beside.</p>
+</div></section>
+
+<div class="stone" style="--from:var(--bg);--to:var(--surface)" aria-hidden="true"><svg viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0 34V26H430V12H770V26H1200V34Z"/></svg></div>
+<section class="section alt" id="reviews"><div class="container">
+  <div class="sec-head"><p class="eyebrow">Testimonials</p><h2>What guests might say</h2>
+  <p class="note"><strong>Sample quotes.</strong> These three are placeholder text written for this concept. They are not real reviews.</p></div>
+  <div class="quotes">
+    <figure class="quote-card"><span class="sample-tag">SAMPLE</span><blockquote>"A calm spot to sit with friends and lose track of time."</blockquote><figcaption>Sample guest</figcaption></figure>
+    <figure class="quote-card"><span class="sample-tag">SAMPLE</span><blockquote>"Easy to settle in with a laptop for a few hours."</blockquote><figcaption>Sample guest</figcaption></figure>
+    <figure class="quote-card"><span class="sample-tag">SAMPLE</span><blockquote>"The kind of place you bring visiting family."</blockquote><figcaption>Sample guest</figcaption></figure>
+  </div>
+  <div class="btn-row"><a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Katte+Kulture+Jayanagar" target="_blank" rel="noopener">Read more on Google<span class="sr-only"> (opens in a new tab)</span></a></div>
+</div></section>
+
+<div class="stone" style="--from:var(--surface);--to:var(--bg)" aria-hidden="true"><svg viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0 34V26H430V12H770V26H1200V34Z"/></svg></div>
+<section class="section" id="instagram"><div class="container">
+  <div class="sec-head"><p class="eyebrow">Instagram</p><h2>Follow <a href="https://www.instagram.com/katte.kulture/" target="_blank" rel="noopener">@katte.kulture<span class="sr-only"> (opens in a new tab)</span></a></h2></div>
+  <div class="insta">
+    <a href="https://www.instagram.com/katte.kulture/" target="_blank" rel="noopener" aria-label="Instagram photo 1 (opens @katte.kulture in a new tab)"><figure class="ph square" data-img="images/insta-1.jpg" data-alt="Instagram-style photo 1 from Katte Kulture" role="img" aria-label="Photo placeholder: Instagram-style photo 1 from Katte Kulture"><span class="ph-label">images/insta-1.jpg</span></figure></a>
+    <a href="https://www.instagram.com/katte.kulture/" target="_blank" rel="noopener" aria-label="Instagram photo 2 (opens @katte.kulture in a new tab)"><figure class="ph square" data-img="images/insta-2.jpg" data-alt="Instagram-style photo 2 from Katte Kulture" role="img" aria-label="Photo placeholder: Instagram-style photo 2 from Katte Kulture"><span class="ph-label">images/insta-2.jpg</span></figure></a>
+    <a href="https://www.instagram.com/katte.kulture/" target="_blank" rel="noopener" aria-label="Instagram photo 3 (opens @katte.kulture in a new tab)"><figure class="ph square" data-img="images/insta-3.jpg" data-alt="Instagram-style photo 3 from Katte Kulture" role="img" aria-label="Photo placeholder: Instagram-style photo 3 from Katte Kulture"><span class="ph-label">images/insta-3.jpg</span></figure></a>
+    <a href="https://www.instagram.com/katte.kulture/" target="_blank" rel="noopener" aria-label="Instagram photo 4 (opens @katte.kulture in a new tab)"><figure class="ph square" data-img="images/insta-4.jpg" data-alt="Instagram-style photo 4 from Katte Kulture" role="img" aria-label="Photo placeholder: Instagram-style photo 4 from Katte Kulture"><span class="ph-label">images/insta-4.jpg</span></figure></a>
+    <a href="https://www.instagram.com/katte.kulture/" target="_blank" rel="noopener" aria-label="Instagram photo 5 (opens @katte.kulture in a new tab)"><figure class="ph square" data-img="images/insta-5.jpg" data-alt="Instagram-style photo 5 from Katte Kulture" role="img" aria-label="Photo placeholder: Instagram-style photo 5 from Katte Kulture"><span class="ph-label">images/insta-5.jpg</span></figure></a>
+    <a href="https://www.instagram.com/katte.kulture/" target="_blank" rel="noopener" aria-label="Instagram photo 6 (opens @katte.kulture in a new tab)"><figure class="ph square" data-img="images/insta-6.jpg" data-alt="Instagram-style photo 6 from Katte Kulture" role="img" aria-label="Photo placeholder: Instagram-style photo 6 from Katte Kulture"><span class="ph-label">images/insta-6.jpg</span></figure></a>
+  </div>
+</div></section>
+
+<div class="stone" style="--from:var(--bg);--to:var(--band)" aria-hidden="true"><svg viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0 34V26H430V12H770V26H1200V34Z"/></svg></div>
+<section class="section band" id="newsletter"><div class="container" style="max-width:760px">
+  <p class="eyebrow">Newsletter</p>
+  <h2>Stay in the loop</h2>
+  <p class="lead">Leave your email for news from the katte. <strong>Concept only: nothing is sent or saved.</strong></p>
+  <form class="news-form" id="news-form" novalidate>
+    <label class="sr-only" for="news-email">Email address</label>
+    <input id="news-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="news-msg" required>
+    <button class="btn btn-light" type="submit">Sign me up</button>
+  </form>
+  <p id="news-msg" role="status"></p>
+</div></section>
+
+<div class="stone" style="--from:var(--band);--to:var(--bg)" aria-hidden="true"><svg viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0 34V26H430V12H770V26H1200V34Z"/></svg></div>
+<section class="section" id="faq"><div class="container">
+  <div class="sec-head"><p class="eyebrow">Good to know</p><h2>Questions</h2></div>
+  <div class="faq">
+  <details><summary>What are your opening hours?</summary><div class="faq-a">We are open every day, 8 AM to 10 PM.</div></details>
+  <details><summary>Where is the cafe?</summary><div class="faq-a">425, 18th Main Rd, 4th T Block East, Pattabhirama Nagar, Jayanagar, Bengaluru 560041. <a href="https://www.google.com/maps/search/?api=1&amp;query=Katte+Kulture+425+18th+Main+Rd+4th+T+Block+East+Jayanagar+Bengaluru+560041" target="_blank" rel="noopener">Open in Google Maps<span class="sr-only"> (opens in a new tab)</span></a></div></details>
+  <details><summary>Is Katte Kulture pet-friendly?</summary><div class="faq-a">Yes, the cafe is pet-friendly.</div></details>
+  <details><summary>Can I work or study there?</summary><div class="faq-a">Yes. It is work-friendly and Wi-Fi is available.</div></details>
+  <details><summary>Do you have outdoor seating?</summary><div class="faq-a">Yes, there is indoor and outdoor seating.</div></details>
+  <details><summary>Is there parking?</summary><div class="faq-a">Please call the cafe to confirm: <a href="tel:+916360244791">063602 44791</a>.</div></details>
+  <details><summary>Do you take reservations?</summary><div class="faq-a">Please call the cafe to confirm: <a href="tel:+916360244791">063602 44791</a>.</div></details>
+  <details><summary>Do you host events?</summary><div class="faq-a">Please call the cafe to confirm: <a href="tel:+916360244791">063602 44791</a>.</div></details>
+</div>
+</div></section>
+
+<div class="stone" style="--from:var(--bg);--to:var(--band)" aria-hidden="true"><svg viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0 34V26H430V12H770V26H1200V34Z"/></svg></div>
+<section class="section band"><div class="container">
+  <h2>Drop by on the katte</h2>
+  <p class="lead">Open daily, 8 AM to 10 PM. 425, 18th Main Rd, 4th T Block East, Pattabhirama Nagar, Jayanagar.</p>
+  <div class="btn-row"><a class="btn btn-light" href="contact.html">Plan your visit</a><a class="btn btn-outline" style="color:inherit" href="https://www.instagram.com/katte.kulture/" target="_blank" rel="noopener">Instagram<span class="sr-only"> (opens in a new tab)</span></a></div>
+</div></section>
+<dialog class="lightbox" id="viewer" aria-label="Photo viewer">
+  <div class="lb-inner">
+    <button class="lb-btn lb-close" type="button">Close ✕</button>
+    <div class="lb-stage"></div>
+    <p class="lb-caption" aria-live="polite"></p>
+    <p class="lb-count"></p>
+    <div class="lb-controls"><button class="lb-btn lb-prev" type="button">← Previous</button><button class="lb-btn lb-next" type="button">Next →</button></div>
+  </div>
+</dialog>
+
+</main>
+<a class="btn plan-cta" href="contact.html">Plan a visit</a>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2>Katte Kulture</h2>
+        <p>Rooted in heritage. Brewed for today.<br>Sip, sit and share on our katte.</p>
+        <p><a href="https://www.instagram.com/katte.kulture/" target="_blank" rel="noopener">Instagram @katte.kulture<span class="sr-only"> (opens in a new tab)</span></a></p>
+      </div>
+      <div>
+        <h2>Hours</h2>
+        <p>Open daily<br>8 AM to 10 PM</p>
+        <p>Phone: <a href="tel:+916360244791">063602 44791</a></p>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <address>425, 18th Main Rd, 4th T Block East,<br>Pattabhirama Nagar, Jayanagar,<br>Bengaluru 560041</address>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Katte+Kulture+425+18th+Main+Rd+4th+T+Block+East+Jayanagar+Bengaluru+560041" target="_blank" rel="noopener">Open in Google Maps<span class="sr-only"> (opens in a new tab)</span></a></p>
+      </div>
+    </div>
+    <p class="draft-note">Photos are stand-ins from Wikimedia Commons, not pictures of the café. <a href="credits.html">Photo credits</a>.<br>Student concept draft for a college final project. This is not the official Katte Kulture website. © <span class="year">2026</span></p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" integrity="sha384-eD5ubmuCcvTdCADWuSchJYE7wcj2nzNr0itbrh6w/KJyBiltSZ8w3VFRBSWu5YQ8" crossorigin="anonymous" defer></script>
+<script src="js/photos.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
